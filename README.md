@@ -163,3 +163,7 @@ builds the docs. Tagging `vX.Y.Z` triggers the release workflow (PyPI Trusted Pu
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
