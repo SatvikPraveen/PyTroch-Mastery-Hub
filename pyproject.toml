@@ -43,7 +43,10 @@ classifiers = [
 ]
 
 dependencies = [
-    "torch>=2.0.0",
+    # torch 2.16.0 on Apple-silicon macOS fails LSTM/GRU inference with
+    # "could not create a primitive" (oneDNN); 2.15.0 and earlier are fine.
+    "torch>=2.0.0; sys_platform != 'darwin'",
+    "torch>=2.0.0,!=2.16.0; sys_platform == 'darwin'",
     "torchvision>=0.15.0",
     "torchaudio>=2.0.0",
     "numpy>=1.21.0",
